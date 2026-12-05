@@ -41,7 +41,7 @@ Między oceną użyteczności AI a zasilaniem firmowych systemów własną wiedz
 
 Za większością biznesowych uzasadnień wdrożeń AI stoi model akceptacji technologii (TAM), który Fred Davis opublikował w 1989 roku. Model przewiduje korzystanie z systemu na podstawie dwóch przekonań: system mi pomaga i łatwo się go obsługuje. W mojej próbie oba przekonania są silne, a z AI korzystają wszyscy, więc według tego modelu wdrożenie już się udało.
 
-Model traktuje użyteczność jako jedną ocenę. Badani doświadczają jej w dwóch postaciach. Kiedy AI pisze za ciebie szkic albo streszcza dokument, zyskujesz od razu i nic cię to nie kosztuje. Kiedy przekazujesz systemowi swoje metody i wyjątki, które znasz tylko ty, firma zyskuje później, a koszt ponosisz ty, bo twoja wiedza przestaje być rzadka.
+Model traktuje użyteczność jako jedną ocenę. Badani doświadczają jej w dwóch postaciach. Kiedy AI pisze za Ciebie szkic albo streszcza dokument, zyskujesz od razu i nic Cię to nie kosztuje. Kiedy przekazujesz systemowi swoje metody i wyjątki, które znasz tylko Ty, firma zyskuje później, a koszt ponosisz Ty, bo Twoja wiedza przestaje być rzadka.
 
 W pracy licencjackiej pierwszą nazywam użytecznością adaptacyjną, a drugą użytecznością kontrybucyjną. Pracownik może ocenić narzędzie na pięć z pięciu z perspektywy firmy i mimo to odmówić jego zasilania, bo te dwie oceny liczy w różnych walutach. W jednej liczy się wartość dla firmy, w drugiej jego własna unikalność.
 
@@ -57,7 +57,7 @@ Zaufanie do wyników AI jest w całej próbie niskie. Tylko 28,6% ufa analizom A
 
 Spodziewałem się, że nieufność będzie rosła wraz z latami doświadczenia. Staż pracy rzeczywiście różnicuje zaufanie (chi-kwadrat 14,47; p = 0,025), ale układ jest bardziej złożony. Najwięcej zaufania mają osoby ze stażem od dwóch do pięciu lat: wysokie zaufanie deklaruje 48,5% z nich. Najmniej ufają AI osoby pracujące ponad dziesięć lat. W tej grupie wysokie zaufanie deklaruje 15,5%, a 43,1% nie ma zdania. To one mają najwięcej wiedzy ukrytej. Moim zdaniem zauważają błędne odpowiedzi, które AI podaje z pełnym przekonaniem.
 
-Grupa ze stażem od sześciu do dziesięciu lat wykazuje najwięcej aktywnej nieufności, 46,2%. Liczy jednak tylko 13 osób, więc traktuję ten wynik jako trop, który warto sprawdzić w twoim zespole.
+Grupa ze stażem od sześciu do dziesięciu lat wykazuje najwięcej aktywnej nieufności, 46,2%. Liczy jednak tylko 13 osób, więc traktuję ten wynik jako trop, który warto sprawdzić w Twoim zespole.
 
 <figure>
   <picture>
@@ -81,7 +81,7 @@ Wiele osób nie dostaje żadnej pomocy, żeby dojść do tego poziomu. Spośród
 
 Pochodzą z kwestionariusza badania, skróconego do najważniejszych pozycji. Zadaj je anonimowo, na skali od 1 do 5, i porównaj wyniki z moimi.
 
-1. **„Chcę zasilać nasze systemy AI własnymi metodami pracy.”** Zgodziło się 44,3%. Jeśli twój wynik jest niższy, kolejne licencje nie pomogą twojemu programowi zarządzania wiedzą.
+1. **„Chcę zasilać nasze systemy AI własnymi metodami pracy.”** Zgodziło się 44,3%. Jeśli Twój wynik jest niższy, kolejne licencje nie pomogą Twojemu programowi zarządzania wiedzą.
 2. **„Ufam analizom AI na tyle, by opierać na nich decyzje biznesowe.”** Zgodziło się 28,6%, a 40,1% się nie zgodziło. Niski wynik może oznaczać, że ludzie po cichu weryfikują odpowiedzi AI, a decyzje zapadają wolniej.
 3. **„Dzieląc się wiedzą z algorytmem, obniżam swoją unikalną wartość.”** Zgodziło się 42,9%. Wysoki wynik to wczesny sygnał ostrzegawczy przed ukrywaniem wiedzy.
 4. **„Firma zapewniła mi odpowiednie szkolenie i jasny komunikat w sprawie AI.”** Wśród badanych 38,7% nie dostało odpowiedniego szkolenia ani wsparcia.
@@ -92,10 +92,10 @@ W [poprzednim wpisie](/pl/blog/napraw-proces-zanim-kupisz-ai/) przekonywałem, �
 
 1. **Zrób z kodyfikowania wiedzy ścieżkę awansu.** Kiedy uczenie systemu liczy się przy decyzjach awansowych, prywatna kalkulacja pracownika się zmienia. Formalna rola mentora dla osób, które uczą system, pokazuje im, że ich wiedza ma znaczenie także po spisaniu.
 2. **Pozwól ekspertom sprawdzać model.** Organizuj sesje, w których model myli się na oczach ludzi znających daną pracę. Eksperci mniej boją się narzędzia, które mogą sprawdzić, i widzą, gdzie nadal są potrzebni.
-3. **Opublikuj listę decyzji, których AI nie podejmie.** W moich danych jasny komunikat, że AI ma wspierać ludzi, idzie w parze z rzeczywistymi szkoleniami (rs = 0,29; p < 0,001). Spisana lista decyzji, które zostają po stronie ludzi, zamienia ten komunikat w zobowiązanie, z którego pracownicy mogą cię rozliczyć.
+3. **Opublikuj listę decyzji, których AI nie podejmie.** W moich danych jasny komunikat, że AI ma wspierać ludzi, idzie w parze z rzeczywistymi szkoleniami (rs = 0,29; p < 0,001). Spisana lista decyzji, które zostają po stronie ludzi, zamienia ten komunikat w zobowiązanie, z którego pracownicy mogą Cię rozliczyć.
 4. **Najpierw szkol, potem proś.** Szkolenia idą w parze z większą gotowością do dzielenia się wiedzą. Ucz pisania promptów i sprawdzania wyników AI jako jednej umiejętności.
 
-Badanie ma swoje ograniczenia: 147 profesjonalistów, dobór celowy, wyniki kierunkowe, a nie reprezentatywne. Respondenci sami zdecydowali o udziale, a odpowiedzi są deklaratywne. To badanie korelacyjne, więc nie dowodzi związków przyczynowych. We własnym zespole twoje wyniki powiedzą więcej niż moje.
+Badanie ma swoje ograniczenia: 147 profesjonalistów, dobór celowy, wyniki kierunkowe, a nie reprezentatywne. Respondenci sami zdecydowali o udziale, a odpowiedzi są deklaratywne. To badanie korelacyjne, więc nie dowodzi związków przyczynowych. We własnym zespole Twoje wyniki powiedzą więcej niż moje.
 
 <aside class="post-sources">
 
